@@ -1,9 +1,5 @@
-The following [compilation options](https://www.sqlite.org/compile.html) are used in this distribution of sqlite3:
-- SQLITE_OMIT_DEPRECATED
-- SQLITE_ENABLE_FTS4
-- SQLITE_ENABLE_FTS5
-- SQLITE_ENABLE_JSON1
-- SQLITE_ENABLE_RTREE
-- SQLITE_DEFAULT_CACHE_SIZE=-16000
-- SQLITE_DEFAULT_FOREIGN_KEYS=1
-- SQLITE_DEFAULT_WAL_SYNCHRONOUS=1
+This documentation was moved:
+
+- [better-sqlite3 latest](https://github.com/JoshuaWise/better-sqlite3/blob/master/docs/compilation.md)
+- [better-sqlite3 v5.0.0](https://github.com/JoshuaWise/better-sqlite3/blob/v5.0.0/docs/compilation.md)
+- [better-sqlite3 v4.2.0](https://github.com/JoshuaWise/better-sqlite3/blob/v4.2.0/docs/compilation.md)
