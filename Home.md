@@ -1,4 +1,5 @@
-- [API documentation](https://github.com/JoshuaWise/better-sqlite3/wiki/API)
-- [Performance](https://github.com/JoshuaWise/better-sqlite3/wiki/Performance) (also see [benchmark results](https://github.com/JoshuaWise/better-sqlite3/wiki/Benchmark))
-- [64-bit integer support](https://github.com/JoshuaWise/better-sqlite3/wiki/64-bit-integer-support)
-- [SQLite3 compilation options](https://github.com/JoshuaWise/better-sqlite3/wiki/SQLite3-compilation-options)
+This documentation was moved:
+
+- [better-sqlite3 latest](https://github.com/JoshuaWise/better-sqlite3/blob/master/docs/README.md#documentation)
+- [better-sqlite3 v5.0.0](https://github.com/JoshuaWise/better-sqlite3/blob/v5.0.0/docs/README.md#documentation)
+- [better-sqlite3 v4.2.0](https://github.com/JoshuaWise/better-sqlite3/blob/v4.2.0/docs/README.md#documentation)
